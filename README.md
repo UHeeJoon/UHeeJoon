@@ -124,6 +124,13 @@
 
 ## Certification
 
+<a href="https://certdirectory.io/profile/yooheejoon?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/yooheejoon.svg?style=card&theme=dark">
+    <img alt="YooHeeJoon on CertDirectory" src="https://certdirectory.io/badge/yooheejoon.svg?style=card">
+  </picture>
+</a>
+
 - **CKA** (Certified Kubernetes Administrator) — 2026.09
 - **정보처리기사** — 2026.09
 - **AWS SAA-C03** (Solutions Architect – Associate) — 2026.07
