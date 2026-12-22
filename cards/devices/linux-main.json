@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "linux-main",
-  "updatedAt": "2026-12-20T00:37:21.013Z",
+  "updatedAt": "2026-12-22T00:37:08.394Z",
   "totals": {
-    "totalTokens": 61604198590,
-    "inputTokens": 29322144,
-    "outputTokens": 178142742,
-    "cacheCreationTokens": 800782270,
-    "cacheReadTokens": 60595660870,
-    "totalCost": 36322.294720524995
+    "totalTokens": 61728081981,
+    "inputTokens": 29323290,
+    "outputTokens": 179220911,
+    "cacheCreationTokens": 805898177,
+    "cacheReadTokens": 60713349039,
+    "totalCost": 36408.32757432499
   },
   "daily": [
     {
@@ -5160,6 +5160,69 @@
           "outputTokens": 38928,
           "cacheCreationTokens": 148458,
           "cacheReadTokens": 4103998,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-20",
+      "totalTokens": 4409796,
+      "inputTokens": 68,
+      "outputTokens": 24225,
+      "cacheCreationTokens": 104217,
+      "cacheReadTokens": 4281286,
+      "totalCost": 2.1747652000000004,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 2.1747652000000004,
+          "totalTokens": 0,
+          "inputTokens": 68,
+          "outputTokens": 24225,
+          "cacheCreationTokens": 104217,
+          "cacheReadTokens": 4281286,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-21",
+      "totalTokens": 45631505,
+      "inputTokens": 458,
+      "outputTokens": 473152,
+      "cacheCreationTokens": 1991433,
+      "cacheReadTokens": 43166462,
+      "totalCost": 34.02962840000001,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 34.02962840000001,
+          "totalTokens": 0,
+          "inputTokens": 458,
+          "outputTokens": 473152,
+          "cacheCreationTokens": 1991433,
+          "cacheReadTokens": 43166462,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-22",
+      "totalTokens": 73842090,
+      "inputTokens": 620,
+      "outputTokens": 580792,
+      "cacheCreationTokens": 3020257,
+      "cacheReadTokens": 70240421,
+      "totalCost": 49.828460200000016,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 49.828460200000016,
+          "totalTokens": 0,
+          "inputTokens": 620,
+          "outputTokens": 580792,
+          "cacheCreationTokens": 3020257,
+          "cacheReadTokens": 70240421,
           "totalCost": 0
         }
       ]
