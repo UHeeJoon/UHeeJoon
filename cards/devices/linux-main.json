@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "linux-main",
-  "updatedAt": "2026-12-23T00:37:08.415Z",
+  "updatedAt": "2026-12-24T00:37:08.868Z",
   "totals": {
-    "totalTokens": 62326087809,
-    "inputTokens": 29328512,
-    "outputTokens": 180764622,
-    "cacheCreationTokens": 810363664,
-    "cacheReadTokens": 61305340447,
-    "totalCost": 36593.29167861999
+    "totalTokens": 63243674871,
+    "inputTokens": 29336884,
+    "outputTokens": 183478893,
+    "cacheCreationTokens": 818954785,
+    "cacheReadTokens": 62211613745,
+    "totalCost": 36899.939273564996
   },
   "daily": [
     {
@@ -5239,41 +5239,62 @@
     },
     {
       "period": "2026-12-23",
-      "totalTokens": 362821633,
-      "inputTokens": 3112,
-      "outputTokens": 812831,
-      "cacheCreationTokens": 2403192,
-      "cacheReadTokens": 359602498,
-      "totalCost": 107.92110076,
+      "totalTokens": 584918285,
+      "inputTokens": 5480,
+      "outputTokens": 1877269,
+      "cacheCreationTokens": 5615750,
+      "cacheReadTokens": 577419786,
+      "totalCost": 201.7740277050001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
-          "cost": 104.5968502,
+          "cost": 181.8114362000002,
           "totalTokens": 0,
-          "inputTokens": 3092,
-          "outputTokens": 796234,
-          "cacheCreationTokens": 2120314,
-          "cacheReadTokens": 358486451,
+          "inputTokens": 5202,
+          "outputTokens": 1715931,
+          "cacheCreationTokens": 4781320,
+          "cacheReadTokens": 556349781,
           "totalCost": 0
         },
         {
           "modelName": "claude-fable-5-2",
-          "cost": 3.2802933999999997,
+          "cost": 19.898192600000005,
           "totalTokens": 0,
-          "inputTokens": 12,
-          "outputTokens": 6306,
-          "cacheCreationTokens": 177478,
-          "cacheReadTokens": 941547,
+          "inputTokens": 250,
+          "outputTokens": 126832,
+          "cacheCreationTokens": 665769,
+          "cacheReadTokens": 20853043,
           "totalCost": 0
         },
         {
           "modelName": "claude-haiku-5-5",
-          "cost": 0.04395716,
+          "cost": 0.064398905,
           "totalTokens": 0,
-          "inputTokens": 8,
-          "outputTokens": 10291,
-          "cacheCreationTokens": 105400,
-          "cacheReadTokens": 174500,
+          "inputTokens": 28,
+          "outputTokens": 34506,
+          "cacheCreationTokens": 168661,
+          "cacheReadTokens": 216962,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-24",
+      "totalTokens": 695490410,
+      "inputTokens": 6004,
+      "outputTokens": 1649833,
+      "cacheCreationTokens": 5378563,
+      "cacheReadTokens": 688456010,
+      "totalCost": 212.79466800000029,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 212.79466800000029,
+          "totalTokens": 0,
+          "inputTokens": 6004,
+          "outputTokens": 1649833,
+          "cacheCreationTokens": 5378563,
+          "cacheReadTokens": 688456010,
           "totalCost": 0
         }
       ]
